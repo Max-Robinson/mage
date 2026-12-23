@@ -48,8 +48,9 @@ lsConf = {
 						[7] = "wand-ifPlayer<100mana",
 					},
 					["SmartBolt"] = {
-						[1] = "frostbolt-ifNotTargetHasDebuff=frostbolt-ifNotLastAction=frostbolt",
-						[2] = "fireball",
+						[1] = "frostbolt-ifNotTargetHasDebuff=frostbolt",
+						[2] = "fireBlast-ifPlayer>40mana-ifNotInCooldown=fireBlast-ifInRange=fireBlast",
+						[3] = "fireball",
 					},
 					["fire"] = {
 						[1] = "stop-ifCasting",
@@ -66,16 +67,16 @@ lsConf = {
 						[12] = "wand-ifPlayer<100mana",
 					},
 				},
-				["showGankMessage"] = false,
-				["mmIsVisible"] = true,
+				["useImmunities"] = true,
+				["Immunities"] = {
+				},
 				["autoTarget"] = false,
 				["deathMinionIsVisible"] = false,
+				["mmIsVisible"] = true,
 				["minionHidesOutOfCombat"] = false,
 				["minimapButtonPos"] = 251.5992347115051,
 				["showActionAlways"] = true,
-				["Immunities"] = {
-				},
-				["useImmunities"] = true,
+				["showGankMessage"] = false,
 			},
 		},
 	},
